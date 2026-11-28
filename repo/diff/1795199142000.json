@@ -1,0 +1,78 @@
+{
+  "repo": {
+    "timestamp": 1795900826000
+  },
+  "packages": {
+    "app.lightalarm": {
+      "metadata": {
+        "lastUpdated": 1795900823000
+      },
+      "versions": {
+        "a5d82dbcb4e105d3146499fc7c4ea986862c65be35bb755ae0df8848519ec123": null,
+        "4b3149c6d0cb2f9b3b195deb7ab263263dc51b51f81af5d0527323a0359dcfb3": {
+          "added": 1795900823000,
+          "file": {
+            "name": "/app.lightalarm_28.apk",
+            "sha256": "4b3149c6d0cb2f9b3b195deb7ab263263dc51b51f81af5d0527323a0359dcfb3",
+            "size": 163306
+          },
+          "manifest": {
+            "versionName": "1.28",
+            "versionCode": 28,
+            "usesSdk": {
+              "minSdkVersion": 28,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "2736dc265e6a6551335fda74e28addd32c7a11f1c6c3523ddfc066469df8339a"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.USE_EXACT_ALARM"
+              },
+              {
+                "name": "android.permission.SCHEDULE_EXACT_ALARM",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.USE_FULL_SCREEN_INTENT"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

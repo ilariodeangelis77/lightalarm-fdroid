@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1795199140000,
+    "timestamp": 1795900823000,
     "version": 20002,
     "name": "My First F-Droid Archive Demo",
     "icon": "icon.png",
@@ -18,13 +18,13 @@
         "Clock",
         "Science & Education"
       ],
-      "suggestedVersionCode": "23",
+      "suggestedVersionCode": "24",
       "description": "LightAlarm wakes you with a simulated sunrise. Before the alarm, the screen\nslowly brightens from deep red to sky blue, gentle nature sounds fade in,\nand the flashlight can switch on at the end.\n\n* Light lead time, colors and brightness curve per alarm\n* Built-in waves, rain, wind and chimes (no audio files), or any sound\n* Sun alarms that follow the real sunrise or dawn for any place, computed\n  offline, with a date-by-date table\n* Offline world map, GPS or typed coordinates\n* Light and dark themes\n* No internet permission, no tracking, tiny (about 160 KB)",
       "license": "Unknown",
       "summary": "Sunrise alarm with dawn light, nature sounds and sun-synced alarms",
       "added": 1795177081000,
       "packageName": "app.lightalarm",
-      "lastUpdated": 1795199140000,
+      "lastUpdated": 1795900823000,
       "localized": {
         "en-US": {
           "name": "LightAlarm"
@@ -34,6 +34,74 @@
   ],
   "packages": {
     "app.lightalarm": [
+      {
+        "added": 1795194653000,
+        "apkName": "app.lightalarm_24.apk",
+        "hash": "a5d82dbcb4e105d3146499fc7c4ea986862c65be35bb755ae0df8848519ec123",
+        "hashType": "sha256",
+        "minSdkVersion": 28,
+        "packageName": "app.lightalarm",
+        "sig": "e94922e0dcb4a547f07cb3656c920c7f",
+        "signer": "2736dc265e6a6551335fda74e28addd32c7a11f1c6c3523ddfc066469df8339a",
+        "size": 163306,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.USE_EXACT_ALARM",
+            null
+          ],
+          [
+            "android.permission.SCHEDULE_EXACT_ALARM",
+            32
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.USE_FULL_SCREEN_INTENT",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+            null
+          ],
+          [
+            "android.permission.ACCESS_COARSE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_FINE_LOCATION",
+            null
+          ]
+        ],
+        "versionCode": 24,
+        "versionName": "1.24"
+      },
       {
         "added": 1795178122000,
         "apkName": "app.lightalarm_23.apk",
